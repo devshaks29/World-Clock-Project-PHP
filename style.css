@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.dashboard {
+    width: 900px;
+    max-width: 95%;
+    text-align: center;
+}
+
+.title {
+    font-size: 42px;
+    letter-spacing: 3px;
+    color: #ffd700;
+    margin-bottom: 40px;
+}
+
+.clock-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 🔥 2 clocks per row */
+    gap: 30px;
+}
+
+.clock-container {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    border: 1px solid rgba(255,215,0,0.3);
+}
+
+.clock-container h2 {
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+
+.clock {
+    font-size: 48px;
+    font-variant-numeric: tabular-nums; /* fixed width digits */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.colon { color: #ffd700; }
+
+.ampm {
+    font-size: 22px;
+    color: #ffd700;
+    margin-left: 8px;
+}
+
+.date {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ccc;
+    letter-spacing: 1px;
+}
+
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .clock-grid {
+        grid-template-columns: 1fr;
+    }
+}
